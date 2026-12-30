@@ -82,6 +82,9 @@ The Operator may use information processed through the Service for the following
 2. RevenueCat may process purchase status, products, renewal or cancellation status, expiration status, identifiers, and other purchase-related information.
 3. RevenueCat’s handling of information is governed by RevenueCat’s own privacy policy and other applicable terms.
 4. New installations of version 1.2 for iOS use an anonymous RevenueCat App User ID. Updates may retain an existing ID to maintain subscription access. Purchase and renewal history is used to check access and analyze subscription activity.
+5. If the app continues to use an ID associated with a legacy account, we may be able to link purchase history and related data to that account.
+6. RevenueCat may process the country or region inferred from your IP address and information about when you view subscription offers. This information may be associated with your App User ID and is used to analyze usage and improve the Service.
+7. We do not use this information to serve third-party ads or to track you across other companies’ apps or websites for advertising purposes.
 
 ## 6. Third-Party Services
 
