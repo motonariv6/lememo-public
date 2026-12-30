@@ -4,59 +4,58 @@ title: Le’memo Support
 permalink: /en/support/
 ---
 
-# Le’memo Support
+**Le’memo 1.2 for iOS** saves records on your device and requires no sign-in. Screens and steps may differ in version 1.1 and earlier.
 
-Thank you for using Le’memo.
+[Backups](#backup) · [App lock](#lock) · [Subscriptions](#plans) · [Contact](#contact)
 
-If you need help with the app, subscriptions, purchases, cloud sync, or other issues, please see the information below.
+## Moving to a new device
+{: #backup}
 
-## Frequently Asked Questions
+1. On the old device, open the backup and restore section in Le’memo settings and create a backup.
+2. Choose a backup password. Save the file somewhere you can access from the new device. Keep your password separately.
+3. On the new device, back up any existing records to a separate file first. Then choose Restore in the same section, select the file from your old device and enter its password.
+4. Check your people, photos and schedule before erasing the old device.
 
-### How do I purchase or restore a subscription?
+**Le’memo cloud sync was discontinued in 1.2.** Back up your records before deleting the app. Restoring purchases only restores access to paid features.
 
-You can purchase a plan from the subscription screen in the app.
+### What if a backup will not open?
 
-If you previously purchased a subscription using the same Apple Account or Google account, please try the “Restore Purchases” option in the app.
+Check the file and the password you chose when creating it. Resetting the app passcode does not change the backup password. Keep the original file and contact support with the error message if you need help.
 
-You can also review your subscription status and billing information in the App Store or Google Play subscription settings.
+## Resetting your app passcode
+{: #lock}
 
-### How do I cancel a subscription?
+Tap the forgotten passcode link on the lock screen. In calculator mode, press and hold “=” for about 1.5 seconds. Verify your identity using Face ID, Touch ID or your device passcode and follow the prompts. Email recovery is no longer available in 1.2.
 
-Please cancel your subscription from the App Store or Google Play subscription management screen.
+## People and records
 
-Deleting or uninstalling the app does not automatically cancel your subscription.
+### I cannot find someone I added
 
-### Cloud sync is not working
+Clear your search and check the favorites and category filters. Review enabled usage modes, relationship categories, Private Mode and Cast Side visibility in settings.
 
-Please check your network connection, restart the app, and try again.
+### How do I erase my records?
 
-If the issue continues, please include the following information when contacting support:
+Open the backup and restore section in settings, choose to delete all records on this device and follow both confirmation prompts. **This permanently removes records and related photos across all modes, including hidden ones.** Create a backup first if you want to keep a copy.
 
-- Le’memo app version
-- iOS / Android version
-- Device model
-- Description of the issue
-- Screenshot showing the issue, if available
+Wallpaper, security settings, purchase information and exported backups remain. For accounts created in earlier versions, see [Account deletion]({{ '/en/delete-account/' | relative_url }}).
 
-### Where can I learn about data and privacy?
+## Subscriptions
+{: #plans}
 
-Please see the [Privacy Policy]({{ '/en/privacy/' | relative_url }}) for information about how Le’memo handles data.
+### How do I purchase or restore a plan?
+
+Choose a plan in the app. If you already purchased one, sign in to the App Store with the Apple Account used to purchase it and select Restore Purchases in the app.
+
+### How do I cancel?
+
+Open device Settings, tap your name, select Subscriptions, then Le’memo. Deleting the app or your records does not cancel your subscription. [Apple’s cancellation instructions](https://support.apple.com/en-us/118428)
 
 ## Contact
+{: #contact}
 
-Email:  
-[motonariv6@gmail.com](mailto:motonariv6@gmail.com)
+Email [motonariv6@gmail.com](mailto:motonariv6@gmail.com) with your device model, OS and app versions, steps to reproduce the issue and any error message.
 
-When contacting support, please include the following where possible:
-
-- Device model
-- OS version
-- Le’memo app version
-- Steps that led to the issue
-- Any error message shown
-- Screenshot
-
-Please do not send passwords, device passcodes, credit card numbers, or other sensitive authentication information.
+Hide names, photos and personal details in screenshots. Never send passwords, passcodes, verification codes, card details or backup files.
 
 ## Related Information
 

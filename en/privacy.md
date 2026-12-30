@@ -4,10 +4,8 @@ title: Le’memo Privacy Policy
 permalink: /en/privacy/
 ---
 
-# Le’memo Privacy Policy
-
 **Effective Date: October 1, 2026**  
-**Last Updated: October 1, 2026**
+**Last Updated: December 30, 2026**
 
 Yusuke Mori (the “Operator”) establishes this Privacy Policy regarding the handling of information in the application “Le’memo” (the “Service”).
 
@@ -40,7 +38,7 @@ The Service may process information such as:
 
 - App settings
 - Language settings
-- Nightlife visibility settings and other display settings
+- Wallpaper, Private Mode, Cast Side visibility and other display settings
 - Subscription status
 - App version
 - Operating system, device type, and other technical information
@@ -72,24 +70,26 @@ The Operator may use information processed through the Service for the following
 7. To prevent fraud, misuse, or security issues
 8. To respond to conduct that violates applicable law or the Terms of Use
 
-## 4. Local Storage
+## 4. On-device records and authentication
 
-1. At present, the primary user data handled by the Service is generally stored locally on the User’s device.
-2. The Operator does not ordinarily access the contents of data stored only on the User’s device in the course of providing the Service.
-3. If a User voluntarily provides data to the Operator for support, backup, export, or other purposes, the Operator may process that data within the scope necessary for such purpose.
+1. Le’memo 1.2 for iOS requires no app sign-in. Records such as profiles, conversations, photos, schedules, visits and sales are stored on the device and do not sync automatically to Le’memo servers.
+2. The Operator does not ordinarily view local records. If you contact support, the Operator uses your email address, message and any images you send as needed to investigate and respond.
+3. The app can request device authentication, for example when you forget your app passcode. The operating system returns an authentication result. The app does not obtain face or fingerprint authentication data or your device passcode.
 
 ## 5. Processing of Purchase Information by RevenueCat
 
 1. The Service uses RevenueCat to manage subscription status, purchases, restorations, and related billing functionality.
 2. RevenueCat may process purchase status, products, renewal or cancellation status, expiration status, identifiers, and other purchase-related information.
 3. RevenueCat’s handling of information is governed by RevenueCat’s own privacy policy and other applicable terms.
+4. New installations of version 1.2 for iOS use an anonymous RevenueCat App User ID. Updates may retain an existing ID to maintain subscription access. Purchase and renewal history is used to check access and analyze subscription activity.
 
 ## 6. Third-Party Services
 
 The Service may use the following third-party services:
 
 - Apple App Store
-- Google Play
+- Google Play where applicable
+- Supabase for authentication and sync, and Apple or Google sign-in services in earlier versions (see Section 16 for earlier accounts)
 - RevenueCat
 
 Information handled by those services is subject to the privacy policies and other terms of the respective service providers.
@@ -101,10 +101,11 @@ Information handled by those services is subject to the privacy policies and oth
 3. In such cases, the Operator will disclose the categories of data transmitted, the purpose of use, the recipient or service provider, and other material information through this Privacy Policy or feature-specific notices.
 4. Information is not automatically transmitted to an external AI service for AI features that have not yet been launched.
 
-## 8. Cloud Sync and Online Backup
+## 8. Encrypted backups and restoration
 
-1. The Service may in the future provide cloud synchronization or online backup functionality.
-2. Before such features are launched, the Operator will disclose the categories of synchronized data, storage location, retention period, security measures, and other relevant information and will update this Privacy Policy where necessary.
+1. Version 1.2 for iOS discontinues Le’memo cloud sync. You can export records to an encrypted file protected by a password you choose and restore them from that file.
+2. You choose where to save the file. If you select a third-party storage provider, its terms and privacy policy apply. Operating system backups depend on your device settings.
+3. Keep the file and password separately. Resetting your app passcode does not change an existing file’s password.
 
 ## 9. Permissions for Photos, Camera, Microphone, Calendar, and Notifications
 
@@ -156,8 +157,8 @@ The Operator will not disclose personal information under the Operator’s contr
 
 ## 16. Deletion and Requests Concerning Data
 
-1. Users may delete information they have recorded through functionality provided by the Service.
-2. If account functionality or cloud synchronization is introduced in the future, the Operator will provide information on how to delete the account and data stored in the cloud.
+1. Version 1.2 for iOS lets you erase all records in settings, including hidden modes. Records disappear upon confirmation. The app cleans up old database and related photo files on the next cold launch. Wallpaper, security settings, purchase information and exported backups remain.
+2. Updating the app or erasing local records does not delete accounts created in earlier versions or associated server data. See [account deletion instructions]({{ '/en/delete-account/' | relative_url }}) to request deletion. Deleting records or an account does not cancel a subscription.
 3. Where applicable law grants rights of access, correction, suspension of use, or other rights concerning personal information held by the Operator, requests may be submitted to the contact address below.
 
 ## 17. Information Concerning Minors

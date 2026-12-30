@@ -4,46 +4,20 @@ title: Le’memo Account Deletion
 permalink: /en/delete-account/
 ---
 
-# Le’memo Account Deletion
+**Le’memo 1.2 for iOS requires no sign-in.** Updating the app does not automatically delete an earlier account or its associated server data.
 
-Le’memo allows users to permanently delete their account directly from the app.
+## Request deletion of an earlier account
 
-Deleting your account removes your Le’memo account and associated cloud data.
+[Request deletion by email](mailto:motonariv6@gmail.com?subject=Le%27memo%20Account%20Deletion%20Request)
 
-## Delete Your Account in the App
+If known, include your previous sign-in method (Apple, Google or email) and the email address associated with your account. Contact us even if you do not remember them. We may ask you to verify ownership. We will process your request within a reasonable time after verification. Never send passwords, verification codes or backup files.
 
-1. Open Le’memo
-2. Open Settings
-3. Select Account
-4. Tap Delete Account
-5. Review the confirmation messages and confirm deletion
+If your version still offers Settings → Account → Delete Account, you can follow the prompts there. Save any records you need first, as this may also remove local data.
 
-After successful deletion, your Le’memo account and associated data are removed and the app returns to an unsigned-in state.
+## What will be deleted?
 
-## Request Account Deletion on the Web
-
-If you cannot access the app, you may request account deletion by email:
-
-[Request account deletion by email](mailto:motonariv6@gmail.com?subject=Le%27memo%20Account%20Deletion%20Request)
-
-Please include the email address of the Google account used with Le’memo.
-
-We may request additional information to verify account ownership.
-
-## Data Deleted
-
-Account deletion removes data associated with your Le’memo account, including:
-
-- Le’memo user account
-- Synced person and profile information
-- Relationship categories
-- Notes, impressions, and interaction records
-- Outings, schedules, visits, and customer visit records
-- Expense and sales records
-- Cloud synchronization state
-- Authentication and recovery-related account information
-- Le’memo user data stored on the device
-- Photos and media managed by Le’memo
+- An account deletion request covers the account, authentication and recovery information, and associated server data such as synced profiles, notes, photos, schedules and sales records.
+- Email requests do not erase records on your devices or files you exported. Follow the [support instructions]({{ '/en/support/' | relative_url }}) to erase local records and delete backup files separately wherever you saved them.
 
 ## Data Not Deleted
 
@@ -52,12 +26,6 @@ Purchase and payment records maintained by Google Play or the Apple App Store ar
 Deleting your Le’memo account does not automatically cancel an active Google Play or App Store subscription.
 
 Please manage or cancel subscriptions through the relevant store subscription settings.
-
-## Processing Time
-
-Deletion initiated in the app is generally processed immediately when successful.
-
-Email deletion requests are processed within a reasonable period after account ownership has been verified.
 
 ## Contact
 
