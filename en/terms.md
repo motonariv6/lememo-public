@@ -4,10 +4,8 @@ title: Le’memo Terms of Use
 permalink: /en/terms/
 ---
 
-# Le’memo Terms of Use
-
 **Effective Date: October 1, 2026**  
-**Last Updated: October 1, 2026**
+**Last Updated: December 30, 2026**
 
 These Terms of Use (“Terms”) set forth the conditions for use of the application “Le’memo” (the “Service”) provided by Yusuke Mori (the “Operator”).
 
@@ -46,39 +44,38 @@ Users must not engage in any of the following:
 
 ## Article 5 (Plans)
 
-1. The Service may provide the following plans:
-   - Base
-   - Standard
-   - Executive
-2. Base is the free basic plan.
-3. Standard and Executive may be offered as paid plans.
-4. Executive is generally positioned as a higher-tier plan that includes the features available under Standard.
-5. The specific features available under each plan will be displayed within the Service or on the purchase screen.
+1. Le’memo 1.2 for iOS requires no app registration or sign-in. The following features apply to this version.
+2. Base is free. It includes basic record keeping, Rose and plain wallpaper, and free previews of premium wallpapers and personal photos.
+3. Standard includes quick entry from widgets, consecutive entry, spending and gift analysis, and the ability to apply premium wallpapers, including personal photos.
+4. Executive includes Standard features plus visit management, sales analysis and rankings, and the option to hide Cast Side.
+5. See the app for details of each plan.
 6. The Operator may change plan names, features, pricing, or other plan details.
 
 ## Article 6 (Paid Plans and Auto-Renewing Subscriptions)
 
-1. Standard, Executive, and other paid plans may be offered as auto-renewing subscriptions through the App Store, Google Play, or other platforms.
-2. The subscription term, price, renewal price, free-trial period, renewal conditions, and other material terms will be displayed on the purchase screen.
-3. Subscriptions automatically renew at the end of each subscription period unless cancelled by the User through the applicable platform.
-4. Deleting or uninstalling the app does not automatically cancel a subscription.
-5. Cancellation, plan changes, billing management, and related procedures shall generally be handled through the account-management features provided by Apple, Google, or the applicable platform.
+1. Standard and Executive on iOS are auto-renewing App Store subscriptions. Monthly plans renew every month and annual plans every year until canceled.
+2. To prevent renewal, cancel at least 24 hours before the current period ends. Open Settings, tap your name, select Subscriptions, then Le’memo. Access generally continues until the end of the paid period.
+3. Uninstalling the app, erasing local records or deleting a previous Le’memo account does not cancel a subscription.
+4. Use your Apple Account to change plans or review billing.
 
 ## Article 7 (Free Trials)
 
-1. The Operator may offer free trials for paid plans.
-2. The duration, eligibility requirements, and price applicable after the free trial will be displayed on the purchase screen.
-3. Standard and Executive may each be offered with a separate free trial.
-4. If a User does not cancel before the end of a free-trial period, the subscription may automatically convert to a paid subscription in accordance with the rules of the applicable platform.
+Free trials apply only when shown on the purchase confirmation screen, for the duration and on the terms displayed. Standard and Executive belong to the same subscription group. Each person can redeem only one Apple introductory offer, including a free trial, within that group.
+
+Cancel at least 24 hours before the trial ends to avoid converting to a paid subscription at the displayed price. Previewing a premium wallpaper alone does not start a subscription or incur a charge.
 
 ## Article 8 (Fees and Price Changes)
 
-1. The price shown on the App Store, Google Play, or other purchase screen at the time of purchase shall apply.
-2. The initial prices planned for Japan are:
-   - Standard: JPY 380 per month / JPY 3,800 per year
-   - Executive: JPY 980 per month / JPY 9,800 per year
-3. Actual prices may vary depending on region, currency, taxes, store pricing, and other conditions.
-4. The Operator may change prices for new purchasers. Changes affecting existing subscribers will be handled in accordance with the rules of the applicable platform and applicable law.
+Base is free. Regular prices for new subscriptions on the Japanese App Store include tax.
+
+| Plan | Monthly (one month) | Annual (one year) |
+|---|---:|---:|
+| Standard | JPY 480 | JPY 4,800 |
+| Executive | JPY 980 | JPY 9,800 |
+
+Annual plans are billed in full for one year. Monthly equivalents are shown for comparison only. Check the amount on Apple’s confirmation screen before buying. Existing subscribers can check their renewal price under Subscriptions in their Apple Account.
+
+The Operator may change prices for new purchasers. Changes affecting existing subscribers will be handled in accordance with the rules of the applicable platform and applicable law.
 
 ## Article 9 (Campaigns, Ambassadors, Testers, and Promotional Benefits)
 
@@ -89,20 +86,22 @@ Users must not engage in any of the following:
 
 ## Article 10 (Restoring Purchases)
 
-1. On supported platforms, Users may be able to restore previously purchased access rights.
-2. The scope of restoration is subject to the specifications of Apple, Google, RevenueCat, or the applicable platform or service.
+Sign in to the App Store with the Apple Account used for the purchase and select Restore Purchases in the app to check active entitlements. Restoring purchases does not restore records or photos. See Article 12 for restoring records.
 
 ## Article 11 (Refunds)
 
-1. Refunds for purchases made through the App Store or Google Play are generally governed by the terms and refund policies of the applicable platform.
+1. Refunds for purchases made through the App Store are generally governed by the terms and refund policies of the applicable platform.
 2. Because the Service is a digital service, refunds requested solely at the User’s discretion after access has begun may not be available except where required by law or platform policy.
+
+[Request a refund from Apple](https://reportaproblem.apple.com/)
 
 ## Article 12 (Data Storage and Backups)
 
-1. The Service may store primary user data locally on the User’s device.
-2. Users are responsible for creating backups as necessary.
-3. The Operator does not guarantee restoration of data lost due to device failure, loss, app deletion, operating-system issues, or other circumstances.
-4. If cloud sync or online backup functionality is introduced in the future, separate conditions may apply to the scope of storage and use of those features.
+1. Version 1.2 for iOS stores records on the device. Le’memo cloud sync has ended. Records do not sync automatically between devices through Le’memo.
+2. Before changing devices or deleting the app, export an encrypted backup of any records you need. Keep the file and password separately. Resetting the app passcode through device authentication does not change the backup password.
+3. Erasing all local records removes records and associated photos across all modes, including hidden ones. Wallpaper, security settings, purchase information and exported backups remain.
+4. The Operator cannot guarantee recovery after device failure or loss, app deletion, or loss of the backup file or password.
+5. See [backup and restore instructions]({{ '/en/support/' | relative_url }}#backup) and [deleting a previous account]({{ '/en/delete-account/' | relative_url }}).
 
 ## Article 13 (AI Features)
 
@@ -144,3 +143,5 @@ The Operator does not warrant the accuracy, completeness, continuity, fitness fo
 - Operator: Yusuke Mori
 - Address: Meguro-ku, Tokyo, Japan (see the “Specified Commercial Transactions Act Disclosure” for full details)
 - Contact: motonariv6@gmail.com
+
+[Support]({{ '/en/support/' | relative_url }}) · [Privacy Policy]({{ '/en/privacy/' | relative_url }}) · [Specified Commercial Transactions Act Disclosure]({{ '/en/tokusho/' | relative_url }})

@@ -4,10 +4,8 @@ title: Specified Commercial Transactions Act Disclosure
 permalink: /en/tokusho/
 ---
 
-# Specified Commercial Transactions Act Disclosure
-
 **Effective Date: October 1, 2026**  
-**Last Updated: October 1, 2026**
+**Last Updated: December 30, 2026**
 
 ## Seller
 
@@ -27,14 +25,14 @@ motonariv6@gmail.com
 
 ## Sales Price
 
-The initial prices planned for Le’memo in Japan are as follows:
+Base is free. Regular prices for new subscriptions on the Japanese App Store include tax.
 
-| Plan | Monthly | Annual |
+| Plan | Monthly (one month) | Annual (one year) |
 |---|---:|---:|
-| Standard | JPY 380 | JPY 3,800 |
+| Standard | JPY 480 | JPY 4,800 |
 | Executive | JPY 980 | JPY 9,800 |
 
-The actual price charged is the price displayed on the App Store, Google Play, or other applicable purchase screen at the time of purchase. Prices may vary by region, currency, tax, store pricing, or other conditions.
+Annual plans are billed in full for one year. Monthly equivalents are shown for comparison only. Check the amount on Apple’s confirmation screen before buying. Existing subscribers can check their renewal price under Subscriptions in their Apple Account.
 
 ## Additional Fees
 
@@ -46,13 +44,11 @@ Users are responsible for:
 
 ## Payment Method
 
-Payment is processed using the payment methods provided by the App Store, Google Play, or other applicable platform.
+On iOS, purchases are billed through the App Store using a payment method on your Apple Account.
 
 ## Timing of Payment
 
-Payment timing is governed by the terms of the applicable platform.
-
-For auto-renewing subscriptions, charges are generally incurred at the time of purchase and at each renewal, except where a free trial applies.
+Unless a free trial or other offer applies, Apple charges you when you confirm your purchase. Renewal charges occur within the 24 hours before the next subscription period starts. The debit date depends on your payment method.
 
 ## Timing of Service Availability
 
@@ -60,39 +56,31 @@ After the purchase has been successfully completed and the applicable entitlemen
 
 ## Subscription Term and Automatic Renewal
 
-1. Standard and Executive are offered as monthly or annual auto-renewing subscriptions.
-2. Unless cancelled through the applicable platform, the subscription automatically renews at the end of each subscription term.
-3. After cancellation, paid features generally remain available until the end of the current billing period. Actual handling is subject to the rules of the applicable platform and applicable law.
-4. Deleting or uninstalling the app does not automatically cancel a subscription.
+1. Standard and Executive on iOS are auto-renewing App Store subscriptions. Monthly plans renew every month and annual plans every year until canceled.
+2. To prevent renewal, cancel at least 24 hours before the current period ends. Open Settings, tap your name, select Subscriptions, then Le’memo. Access generally continues until the end of the paid period.
+3. Uninstalling the app, erasing local records or deleting a previous Le’memo account does not cancel a subscription.
 
 ## Free Trials
 
-1. Standard and Executive may each be offered with a one-month free trial.
-2. Eligibility and other conditions are shown on the purchase screen and are subject to the rules of the applicable platform.
-3. If a User does not cancel before the end of the free-trial period, the subscription may automatically convert to a paid subscription at the displayed price.
-4. Because Standard and Executive are offered as separate products, a separate free trial may be available for each where permitted by the applicable platform and purchase conditions.
+Free trials apply only when shown on the purchase confirmation screen, for the duration and on the terms displayed. Standard and Executive belong to the same subscription group. Each person can redeem only one Apple introductory offer, including a free trial, within that group.
+
+Cancel at least 24 hours before the trial ends to avoid converting to a paid subscription at the displayed price. Previewing a premium wallpaper alone does not start a subscription or incur a charge.
 
 ## Cancellation
 
-### Purchases made through the App Store
-
-Cancel through the subscription-management screen associated with the User’s Apple Account.
-
-### Purchases made through Google Play
-
-Cancel through the subscription-management section of Google Play, such as “Payments & subscriptions.”
-
-Where technically available, the Service may also provide links to the applicable subscription-management screen.
+Open Settings, tap your name, select Subscriptions, choose Le’memo and tap Cancel Subscription. [Apple’s instructions](https://support.apple.com/en-us/118428)
 
 ## Returns, Cancellations, and Refunds
 
 1. Because the Service is a digital service, there is no physical product return after service access has begun.
-2. Purchase cancellation and refunds are governed by the terms, refund policies, and applicable rules of the App Store, Google Play, or other relevant platform.
+2. Purchase cancellation and refunds are governed by the terms, refund policies, and applicable rules of the App Store.
 3. Except where required by law or platform policy, refunds requested solely at the User’s discretion may not be available after access has begun.
+
+[Request a refund from Apple](https://reportaproblem.apple.com/)
 
 ## System Requirements
 
-Supported operating systems, devices, and other system requirements are displayed on the Le’memo listing in the App Store or Google Play.
+Check Compatibility on the [Japanese App Store listing](https://apps.apple.com/jp/app/id6816705545) for supported operating systems and devices.
 
 ## Special Conditions
 
@@ -102,4 +90,4 @@ Supported operating systems, devices, and other system requirements are displaye
 
 ## Handling of Personal Information
 
-Please refer to the “Le’memo Privacy Policy” for information regarding the handling of personal information and other data.
+[Support]({{ '/en/support/' | relative_url }}) · [Privacy Policy]({{ '/en/privacy/' | relative_url }})
