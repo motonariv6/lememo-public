@@ -8,6 +8,7 @@ permalink: /
   <h1>Le’memo</h1>
   <p>たくさんの出会いを、深いつながりへ</p>
   <p lang="en">Remember the moments. Keep what matters.</p>
+  <p><a href="{{ '/ja/app/' | relative_url }}">Le’memoの使い方と特長を見る</a></p>
 </div>
 
 <div class="legal-grid">
