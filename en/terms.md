@@ -5,7 +5,7 @@ permalink: /en/terms/
 ---
 
 **Effective Date: October 1, 2026**  
-**Last Updated: December 30, 2026**
+**Last Updated: January 2, 2027**
 
 These Terms of Use (“Terms”) set forth the conditions for use of the application “Le’memo” (the “Service”) provided by Yusuke Mori (the “Operator”).
 
@@ -44,7 +44,7 @@ Users must not engage in any of the following:
 
 ## Article 5 (Plans)
 
-1. Le’memo 1.2 for iOS requires no app registration or sign-in. The following features apply to this version.
+1. Le’memo for iOS (version 1.2 and later) requires no app registration or sign-in. The following features apply to these versions.
 2. Base is free. It includes basic record keeping, Rose and plain wallpaper, and free previews of premium wallpapers and personal photos.
 3. Standard includes quick entry from widgets, consecutive entry, spending and gift analysis, and the ability to apply premium wallpapers, including personal photos.
 4. Executive includes Standard features plus visit management, sales analysis and rankings, and the option to hide Cast Side.
@@ -97,7 +97,7 @@ Sign in to the App Store with the Apple Account used for the purchase and select
 
 ## Article 12 (Data Storage and Backups)
 
-1. Version 1.2 for iOS stores records on the device. Le’memo cloud sync has ended. Records do not sync automatically between devices through Le’memo.
+1. Le’memo for iOS (version 1.2 and later) stores records on the device. Le’memo cloud sync has ended. Records do not sync automatically between devices through Le’memo.
 2. Before changing devices or deleting the app, export an encrypted backup of any records you need. Keep the file and password separately. Resetting the app passcode through device authentication does not change the backup password.
 3. Erasing all local records removes records and associated photos across all modes, including hidden ones. Wallpaper, security settings, purchase information and exported backups remain.
 4. The Operator cannot guarantee recovery after device failure or loss, app deletion, or loss of the backup file or password.

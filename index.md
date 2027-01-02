@@ -6,7 +6,8 @@ permalink: /
 
 <div class="legal-hero">
   <h1>Le’memo</h1>
-  <p>Remember the moments. Keep what matters.</p>
+  <p>たくさんの出会いを、深いつながりへ</p>
+  <p lang="en">Remember the moments. Keep what matters.</p>
 </div>
 
 <div class="legal-grid">
@@ -38,6 +39,7 @@ permalink: /
     <ul>
       <li><a href="{{ '/ja/delete-account/' | relative_url }}">アカウント削除</a></li>
       <li><a href="{{ '/ja/support/' | relative_url }}">サポート</a></li>
+      <li><a href="{{ '/ja/support/' | relative_url }}#tutorial">iOS版1.3のチュートリアルと分析</a></li>
     </ul>
   </div>
 
@@ -46,6 +48,7 @@ permalink: /
     <ul>
       <li><a href="{{ '/en/delete-account/' | relative_url }}">Account Deletion</a></li>
       <li><a href="{{ '/en/support/' | relative_url }}">Support</a></li>
+      <li><a href="{{ '/en/support/' | relative_url }}#tutorial">Tutorial and analytics in iOS version 1.3</a></li>
     </ul>
   </div>
 
@@ -59,5 +62,5 @@ permalink: /
 </p>
 
 <p class="legal-meta">
-  © 2026 Le’memo / Yusuke Mori
+  © 2026–2027 Le’memo / Yusuke Mori
 </p>

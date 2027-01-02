@@ -5,7 +5,7 @@ permalink: /en/privacy/
 ---
 
 **Effective Date: October 1, 2026**  
-**Last Updated: December 30, 2026**
+**Last Updated: January 2, 2027**
 
 Yusuke Mori (the “Operator”) establishes this Privacy Policy regarding the handling of information in the application “Le’memo” (the “Service”).
 
@@ -72,7 +72,7 @@ The Operator may use information processed through the Service for the following
 
 ## 4. On-device records and authentication
 
-1. Le’memo 1.2 for iOS requires no app sign-in. Records such as profiles, conversations, photos, schedules, visits and sales are stored on the device and do not sync automatically to Le’memo servers.
+1. Le’memo for iOS (version 1.2 and later) requires no app sign-in. Records such as profiles, conversations, photos, schedules, visits and sales are stored on the device and do not sync automatically to Le’memo servers.
 2. The Operator does not ordinarily view local records. If you contact support, the Operator uses your email address, message and any images you send as needed to investigate and respond.
 3. The app can request device authentication, for example when you forget your app passcode. The operating system returns an authentication result. The app does not obtain face or fingerprint authentication data or your device passcode.
 
@@ -81,7 +81,7 @@ The Operator may use information processed through the Service for the following
 1. The Service uses RevenueCat to manage subscription status, purchases, restorations, and related billing functionality.
 2. RevenueCat may process purchase status, products, renewal or cancellation status, expiration status, identifiers, and other purchase-related information.
 3. RevenueCat’s handling of information is governed by RevenueCat’s own privacy policy and other applicable terms.
-4. New installations of version 1.2 for iOS use an anonymous RevenueCat App User ID. Updates may retain an existing ID to maintain subscription access. Purchase and renewal history is used to check access and analyze subscription activity.
+4. New installations of Le’memo for iOS (version 1.2 and later) use an anonymous RevenueCat App User ID. Updates may retain an existing ID to maintain subscription access. Purchase and renewal history is used to check access and analyze subscription activity.
 5. If the app continues to use an ID associated with a legacy account, we may be able to link purchase history and related data to that account.
 6. RevenueCat may process the country or region inferred from your IP address and information about when you view subscription offers. This information may be associated with your App User ID and is used to analyze usage and improve the Service.
 7. We do not use this information to serve third-party ads or to track you across other companies’ apps or websites for advertising purposes.
@@ -106,7 +106,7 @@ Information handled by those services is subject to the privacy policies and oth
 
 ## 8. Encrypted backups and restoration
 
-1. Version 1.2 for iOS discontinues Le’memo cloud sync. You can export records to an encrypted file protected by a password you choose and restore them from that file.
+1. Le’memo cloud sync was discontinued in iOS app version 1.2. You can export records to an encrypted file protected by a password you choose and restore them from that file.
 2. You choose where to save the file. If you select a third-party storage provider, its terms and privacy policy apply. Operating system backups depend on your device settings.
 3. Keep the file and password separately. Resetting your app passcode does not change an existing file’s password.
 
@@ -160,7 +160,7 @@ The Operator will not disclose personal information under the Operator’s contr
 
 ## 16. Deletion and Requests Concerning Data
 
-1. Version 1.2 for iOS lets you erase all records in settings, including hidden modes. Records disappear upon confirmation. The app cleans up old database and related photo files on the next cold launch. Wallpaper, security settings, purchase information and exported backups remain.
+1. Le’memo for iOS (version 1.2 and later) lets you erase all records in settings, including hidden modes. Records disappear upon confirmation. The app cleans up old database and related photo files on the next cold launch. Wallpaper, security settings, purchase information and exported backups remain.
 2. Updating the app or erasing local records does not delete accounts created in earlier versions or associated server data. See [account deletion instructions]({{ '/en/delete-account/' | relative_url }}) to request deletion. Deleting records or an account does not cancel a subscription.
 3. Where applicable law grants rights of access, correction, suspension of use, or other rights concerning personal information held by the Operator, requests may be submitted to the contact address below.
 
