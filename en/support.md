@@ -26,7 +26,7 @@ Yes. Tap the highlighted sample card to explore a profile and notes. Choose “A
 
 ### What can I see?
 
-Open Stats at the bottom of the screen and check the mode and date range.
+Open the Stats tab and check the mode and date range.
 
 - **Private** — Review how you met people and patterns in your outings.
 - **Business** — Look up past client events by company and see which venues you visited.
