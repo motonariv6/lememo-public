@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:image" content="{{ '/assets/lememo/share.webp' | absolute_url }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ '/assets/lememo/site.css' | relative_url }}">
+<script src="{{ '/assets/lememo/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">本文に移動</a>
+<header><div class="wrap bar">
+<a href="../app/"><img class="logo" src="../../assets/lememo/logo.webp" alt="Le’memo ホーム" width="515" height="179"></a>
+<nav aria-label="メイン"><a href="../app/#stories">3つの使い方</a><a href="../app/#features">機能</a><a href="../app/#plans">プラン</a><a href="../guide/">使い方ガイド</a><a href="../support/">サポート</a></nav>
+<a class="cta" href="https://apps.apple.com/jp/app/id6816705545">App Store<span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main">{{ content }}</main>
+<footer><div class="wrap">
+<img class="logo" src="../../assets/lememo/logo.webp" alt="Le’memo" width="515" height="179">
+<nav aria-label="フッター"><a href="../app/">ホーム</a><a href="../guide/">使い方ガイド</a><a href="../support/#contact">お問い合わせ</a><a href="../privacy/">プライバシーポリシー</a><a href="../terms/">利用規約</a><a href="../tokusho/">特定商取引法に基づく表記</a><a href="../../en/support/" lang="en">English support</a></nav>
+<small>© 2026–2027 Le’memo / Yusuke Mori</small>
+</div></footer>
+</body></html>
